@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit 0; output contains 'records=24 valid=24 invalid=0',exit 0; records=24 valid=24 invalid=0 alarms=13 | PASSED,PASS,output/test-log.txt (T01)
+T02,Missing or empty input,exit 1; output contains 'value: missing',exit 1; line 2: value: missing | records=1 valid=0 invalid=1 alarms=0 | REJECTED: no output written,PASS,output/test-log.txt (T02)
+T03,Constraint violation,exit 1; output contains 'value: must be >= 0',exit 1; line 2: value: must be >= 0 for this sensor | records=1 valid=0 invalid=1 alarms=0 | REJECTED: no output written,PASS,output/test-log.txt (T03)

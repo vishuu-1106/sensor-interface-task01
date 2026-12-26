@@ -1,0 +1,16 @@
+== T01 Normal input: data/practice-data.csv
+records=24 valid=24 invalid=0 alarms=13
+PASSED
+exit code=0
+
+== T02 Missing or empty input: tests/missing-value-synthetic.csv
+line 2: value: missing
+records=1 valid=0 invalid=1 alarms=0
+REJECTED: no output written
+exit code=1
+
+== T03 Constraint violation: tests/constraint-violation-synthetic.csv
+line 2: value: must be >= 0 for this sensor
+records=1 valid=0 invalid=1 alarms=0
+REJECTED: no output written
+exit code=1
